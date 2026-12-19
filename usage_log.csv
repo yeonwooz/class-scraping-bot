@@ -53,3 +53,7 @@ Call log:
 2026-11-07,18,True,13.1,bot,
 2026-12-05,18,True,11.2,bot,
 2026-12-12,19,True,12.7,bot,
+2026-12-19,0,False,214.1,bot,"scrape-error: 4회 시도 후 스크래핑 실패: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to ""https://www.ssmdacademy.com/write"", waiting until ""networkidle""
+"
